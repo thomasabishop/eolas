@@ -1,0 +1,28 @@
+filters:
+  and:
+    - file.ctime > "2026-03-03"
+formulas:
+  Untitled: ""
+properties:
+  file.size:
+    displayName: size
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.ctime > "2026-03-01"
+        - '!file.name.contains("2026")'
+    order:
+      - updated
+      - file.name
+      - tags
+      - file.backlinks
+      - file.size
+    sort:
+      - property: updated
+        direction: DESC
+    columnSize:
+      file.name: 936
+      note.tags: 412
+      file.backlinks: 598

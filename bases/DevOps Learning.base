@@ -1,0 +1,16 @@
+filters:
+  and:
+    - file.hasTag("devops", "itv-dev-ops")
+views:
+  - type: table
+    name: Table
+    order:
+      - file.name
+    sort:
+      - property: updated
+        direction: DESC
+  - type: list
+    name: Bullets
+    filters:
+      and:
+        - file.hasTag("devops")
