@@ -1,4 +1,4 @@
-## Eolas
+# eolas
 
 ### Related projects
 
