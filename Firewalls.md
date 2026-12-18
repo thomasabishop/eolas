@@ -1,5 +1,5 @@
 ---
-tags: [networks, servers, firewalls]
+tags: [networks, servers, firewalls, homelab]
 created: Sunday, February 09, 2025
 ---
 

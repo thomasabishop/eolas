@@ -2,6 +2,7 @@
 tags:
   - networks
   - VPN
+  - homelab
 created: Monday, February 24, 2025
 updated: 2026-05-16T13:39
 ---

@@ -1,5 +1,5 @@
 ---
-tags: [networks, proxies]
+tags: [networks, proxies, homelab]
 created: Monday, February 03, 2025
 ---
 

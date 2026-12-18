@@ -1,5 +1,5 @@
 ---
-tags: [networks, internet]
+tags: [networks, internet, homelab]
 ---
 
 ## IPv4 vs IPv6

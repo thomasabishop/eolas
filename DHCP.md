@@ -1,5 +1,5 @@
 ---
-tags: [internet, networks]
+tags: [internet, networks, homelab]
 ---
 
 # DHCP

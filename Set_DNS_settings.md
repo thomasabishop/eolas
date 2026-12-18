@@ -1,6 +1,6 @@
 ---
 id: 2w0e
-tags: [linux, networks]
+tags: [linux, networks, homelab]
 created: Wednesday, June 12, 2024
 ---
 

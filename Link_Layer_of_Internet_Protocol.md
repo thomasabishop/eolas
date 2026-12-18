@@ -1,5 +1,5 @@
 ---
-tags: [networks, internet]
+tags: [networks, internet, homelab]
 created: Tuesday, August 06, 2024
 ---
 

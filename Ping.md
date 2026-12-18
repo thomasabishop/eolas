@@ -1,5 +1,5 @@
 ---
-tags: [networks, procedural]
+tags: [networks, procedural, homelab]
 created: Monday, January 13, 2025
 ---
 

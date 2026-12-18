@@ -1,5 +1,5 @@
 ---
-tags: [networks, procedural, linux]
+tags: [networks, procedural, linux, homelab]
 ---
 
 # View IP addresses

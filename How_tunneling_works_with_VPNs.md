@@ -1,5 +1,5 @@
 ---
-tags: [networks, VPN]
+tags: [networks, VPN, homelab]
 created: Monday, February 24, 2025
 ---
 

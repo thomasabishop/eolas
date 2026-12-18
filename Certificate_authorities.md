@@ -1,5 +1,5 @@
 ---
-tags: [networks, servers]
+tags: [networks, servers, homelab]
 created: Sunday, February 09, 2025
 ---
 
@@ -16,8 +16,8 @@ impersonate legitimate websites.
 Certificates exist to authenticate domains, prior to the exchange of encrypted
 data. To do this, a server generates a certificate with a reputable Certificate
 Authority, thereby verifying its identity with the CA. It sends this certificate
-(which includes its [public key](Public_key_cryptography.md)) when
-initiating a connection with a client.
+(which includes its [public key](Public_key_cryptography.md)) when initiating a
+connection with a client.
 
 In addition to the public key, the certificate provides:
 

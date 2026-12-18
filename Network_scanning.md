@@ -1,6 +1,6 @@
 ---
 id: ippn
-tags: [networks, procedural, linux, dns]
+tags: [networks, procedural, linux, dns, homelab]
 created: Monday, June 10, 2024
 ---
 

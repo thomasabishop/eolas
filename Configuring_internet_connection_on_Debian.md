@@ -1,5 +1,5 @@
 ---
-tags: [networks, internet, Debian, linux, Ethernet]
+tags: [networks, internet, Debian, linux, Ethernet, homelab]
 ---
 
 ## Ethernet
